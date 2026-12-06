@@ -4,7 +4,7 @@ title: Home
 permalink: /index.html
 nav_order: 0
 ---
-Hi hello! People usually call me M [(pronounced /'ɛm/)](https://en.wikipedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-M.wav). My pronouns are she/they and I am 21 years old.
+Hi hello! People usually call me M [(pronounced /'ɛm/)](https://en.wikipedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-M.wav). My pronouns are she/they and I am 22 years old.
 
 I do lots of silly things in my free time :3 - I mainly dabble with computers, do radio stuff, and some electronics (although I'm terrible at electronics).
 
